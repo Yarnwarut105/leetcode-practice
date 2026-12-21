@@ -2,13 +2,6 @@
 
 A personal repository for practicing Data Structures and Algorithms through LeetCode problems.
 
-## Repository Structure
-
-- `Casual/` — Easy-level problems
-- `Intermediate/` — Medium-level problems
-- `Advanced/` — Hard-level problems
-- `docs/` — Notes and learning documentation
-
 ## Solution Format
 
 Each problem solution may include:
